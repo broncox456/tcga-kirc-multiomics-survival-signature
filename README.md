@@ -279,7 +279,16 @@ external validation in independent ccRCC cohorts
 integration with mutation and copy-number data
 development of prognostic multi-marker scores
 
+---
+
+## Scope and Disclaimer
+
+**Status:** public-data reanalysis — hypothesis-generating, no external validation. Not a prognostic classifier, not a validated clinical tool, not a medical device, no regulatory clearance. Results must not be used for patient-level decisions.
+
+**Data provenance:** public TCGA-KIRC transcriptomic (RNA-seq), proteomic (RPPA) and clinical data obtained through TCGA/GDC. No identifiable patient data are used or shared.
+
 ## Author
 
-Cristian Arias, MD
-Nephrologist | Healthcare Data Scientist | Bioinformatics
+**Cristian Arias Ramírez, MD, MSc** — Nephrologist & Internal Medicine Specialist · MSc Bioinformatics and Precision Medicine (Universidad Alfonso X el Sabio, 2026)
+
+[LinkedIn](https://www.linkedin.com/in/cristian-arias-healthcare-data/) · [Full portfolio](https://github.com/broncox456)
