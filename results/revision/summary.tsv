@@ -1,0 +1,2 @@
+total	complete	excluded	events	stage_missing	grade_missing	old_stage_not_applicable	clinical_C	clinical_cluster_C	delta_C	LR_p	ph_global	ph_cluster
+475	468	7	163	3	4	475	0.763924265579895	0.767490236033282	0.00356597045338758	0.0117108635015158	0.00265357792316032	0.171797865507063
